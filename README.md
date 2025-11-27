@@ -1,21 +1,21 @@
-# TROBULE-SHOOTING-CE-AMPLIFIER-EXP-NO-7.
+# FREQUENCY-RESPOONSE-OF-COMMON-SOURCE-FET-AMPLIFIER
 # AIM AND APPARATUS REQUIRED 
-<img width="451" height="526" alt="image" src="https://github.com/user-attachments/assets/79e5b15f-c49c-46e2-8af4-0696f2e89998" />
+<img width="402" height="629" alt="image" src="https://github.com/user-attachments/assets/b3165780-7180-43e3-8308-f13c3aea6c3e" />
 
-# CIRCUIT DIAGRAM
-<img width="445" height="382" alt="image" src="https://github.com/user-attachments/assets/20227a68-1641-4992-a3b9-8b819a68e1c0" />
+# CIRCUIT DIAGRAM 
+<img width="377" height="323" alt="image" src="https://github.com/user-attachments/assets/3ff8df1f-b197-4c2d-b1fe-ab07198954b9" />
 
 # MODEL GRAPH 
-<img width="415" height="332" alt="image" src="https://github.com/user-attachments/assets/7debb37c-dcf1-4449-a34a-8f04d14a94a5" />
+<img width="372" height="324" alt="image" src="https://github.com/user-attachments/assets/75443c54-2b6f-4632-9306-542aad7f52b4" />
 
-# TABULATION 
-<img width="486" height="657" alt="image" src="https://github.com/user-attachments/assets/1702ea5d-e173-45dd-a1c4-9403010149f1" />
+# THEORY 
+<img width="369" height="554" alt="image" src="https://github.com/user-attachments/assets/03132539-e4c0-449e-928a-025b950812be" />
 
-# THEORY AND PROCEDURE  
-<img width="414" height="159" alt="image" src="https://github.com/user-attachments/assets/71863f02-b99f-48cd-b0d9-6b3fe05a08ce" />
-<img width="419" height="694" alt="image" src="https://github.com/user-attachments/assets/00fbf81c-3839-4e9d-8172-6f8eb0842f1f" />
-<img width="420" height="304" alt="image" src="https://github.com/user-attachments/assets/ab79dd15-287e-4011-9615-5c13b533be7c" />
+# PROCEDURE 
+<img width="388" height="567" alt="image" src="https://github.com/user-attachments/assets/1c71160a-7792-4912-8599-eaf01b72bd21" />
+
+# GRAPH 
+<img width="912" height="700" alt="image" src="https://github.com/user-attachments/assets/f5a8e276-a4ce-4a80-8948-2a21a09eadd2" />
 
 # RESULT 
-<img width="448" height="269" alt="image" src="https://github.com/user-attachments/assets/8fef503d-e7dc-4832-9de6-c9090b5c0aa5" />
-
+<img width="405" height="297" alt="image" src="https://github.com/user-attachments/assets/4e56b221-6bcb-43fe-b4c6-6e7da3c2ecec" />
